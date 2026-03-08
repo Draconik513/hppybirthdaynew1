@@ -17,10 +17,10 @@ export default function BirthdayParticles() {
     { text: "3", font: `700 ${responsiveFontSize(200, 100, 240)}px sans-serif`, color: "#ffffff" },
     { text: "2", font: `700 ${responsiveFontSize(200, 100, 240)}px sans-serif`, color: "#ffffff" },
     { text: "1", font: `700 ${responsiveFontSize(200, 100, 240)}px sans-serif`, color: "#ffffff" },
-    { text: "HAPPY", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
-    { text: "BIRTHDAY", font: `700 ${responsiveFontSize(140, 60, 180)}px sans-serif`, color: "#ffffff" },
-    { text: "HONEY", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
-    { text: "HAPPY +20", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
+    { text: "I", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
+    { text: "LOVE❤️", font: `700 ${responsiveFontSize(140, 60, 180)}px sans-serif`, color: "#ffffff" },
+    { text: "YOU🫵", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
+    { text: "ANHA", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
   ];
 
   function hexToRgb(hex) {
@@ -51,7 +51,7 @@ export default function BirthdayParticles() {
       ctx.fillRect(0, 0, w, h);
 
       for (let i = 0; i < columns; i++) {
-        const ch = "HAPPYBIRTHDAY"[Math.floor(Math.random() * "HAPPYBIRTHDAY".length)];
+        const ch = "ILOVEUU"[Math.floor(Math.random() * "ILOVEUU".length)];
         const yIndex = drops[i];
         const y = yIndex * fontSize;
 
