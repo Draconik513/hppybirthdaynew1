@@ -20,7 +20,7 @@ export default function BirthdayParticles() {
     { text: "HAPPY", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
     { text: "BIRTHDAY TO❤️", font: `700 ${responsiveFontSize(140, 60, 180)}px sans-serif`, color: "#ffffff" },
     { text: "YOU🫵", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
-    { text: "SYAHRONI REYHAN ALDYCK", font: `700 ${responsiveFontSize(70, 28, 120)}px sans-serif`, color: "#ffffff" },
+    { text: "SYAHRONI REYHAN ALDYCK", font: `700 ${responsiveFontSize(100, 45, 130)}px sans-serif`, color: "#ffffff", lines: ["SYAHRONI", "REYHAN ALDYCK"] },
   ];
 
   function hexToRgb(hex) {
@@ -112,7 +112,16 @@ export default function BirthdayParticles() {
       offCtx.textBaseline = "middle";
       offCtx.fillStyle = "#fff";
 
-      offCtx.fillText(textObj.text, offCanvas.width / 2, offCanvas.height / 2);
+      const isLandscapeMobile = offCanvas.width < 900 && offCanvas.width > offCanvas.height;
+      if (isLandscapeMobile && textObj.lines) {
+        const lineHeight = parseInt(textObj.font) * 1.2;
+        const startY = offCanvas.height / 2 - (lineHeight * (textObj.lines.length - 1)) / 2;
+        textObj.lines.forEach((line, i) => {
+          offCtx.fillText(line, offCanvas.width / 2, startY + i * lineHeight);
+        });
+      } else {
+        offCtx.fillText(textObj.text, offCanvas.width / 2, offCanvas.height / 2);
+      }
 
       const img = offCtx.getImageData(0, 0, offCanvas.width, offCanvas.height);
       const pos = [];
