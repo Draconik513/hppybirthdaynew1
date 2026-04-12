@@ -20,7 +20,7 @@ export default function BirthdayParticles() {
     { text: "HAPPY", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
     { text: "BIRTHDAY TO❤️", font: `700 ${responsiveFontSize(140, 60, 180)}px sans-serif`, color: "#ffffff" },
     { text: "YOU🫵", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
-    { text: "SYAHRONI REYHAN ALDYCK", font: `700 ${responsiveFontSize(140, 70, 180)}px sans-serif`, color: "#ffffff" },
+    { text: "SYAHRONI REYHAN ALDYCK", font: `700 ${responsiveFontSize(70, 28, 120)}px sans-serif`, color: "#ffffff" },
   ];
 
   function hexToRgb(hex) {
